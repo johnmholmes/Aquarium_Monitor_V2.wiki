@@ -6,9 +6,9 @@
 
 - The backup will be set to come on if the temperature drops to below 24 degrees C and will turn off again at 25 degrees C, It will also send out 2 mqtt messages over WIFI to the Raspberry Pi, 1 will be the display tank temperature, and the other will be whether the backup heater is on or off.
 
-### Current Version
+## Current Version
 
-- The current version I am running on the tank is backup_heater_v1.
+### The current version I am running on the tank is backup_heater_v1.
 
 - I have decided to simplify the sketch from the previous ones shown is the early videos.
 
