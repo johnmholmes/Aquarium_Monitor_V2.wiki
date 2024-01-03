@@ -19,3 +19,10 @@
 - I have also removed the manual over ride as I felt this was not needed or the eeprom section of code.
 
 - I have added the dreaded delay(60000) function to control the timing of the void loop()
+
+## Testing
+
+### Start 1/1/2024
+
+- I will be running this as a test program for the next few months unless any bugs show up in the sketch. These will be documented here if anything happens.
+
