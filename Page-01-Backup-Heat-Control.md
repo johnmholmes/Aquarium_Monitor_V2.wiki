@@ -8,7 +8,7 @@
 
 ## Current Version
 
-### The current version I am running on the tank is backup_heater_v1.
+### The current version is backup_heater_v1.
 
 - I have decided to simplify the sketch from the previous ones shown is the early videos.
 
