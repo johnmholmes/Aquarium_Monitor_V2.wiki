@@ -1,6 +1,6 @@
 ## Last edited 4/1/2024
 
-This page will be used to detail software based on the Raspberry Pi 4 I use.
+This page will be used to detail software based on the Raspberry Pi 4 I used in the videos. Some items I have stopped using but have left them here in case someone is interested in possibly using them.
 
 ### Node Red
 
@@ -25,6 +25,8 @@ Follow the on screen prompts I answered yes.
 
 ###  Crontab
 
+This method is no longer used.
+
 - To edit the cron we need to go into a terminal window and type " crontab - e" and press enter and then scroll down to the bottom off the page and add the program we want the the Raspberry Pi to run a at certain times.
 
 - Here is the website I would recomend to work out what the schedule that you require.
@@ -38,6 +40,8 @@ https://www.youtube.com/watch?v=uB7GCXPVRgE
 ----
 
 ### 1 Wire
+
+This method is no longer used.
 
 - This was planned to be used for the DS18B20 temperature sensors and requires to be configure from within the Raspberry Pi preferences.
 
