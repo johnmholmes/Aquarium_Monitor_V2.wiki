@@ -39,6 +39,7 @@ The stray reading are annoying though they maybe due to bad connections as when 
 # 8 August
 
 Spent today working on a Tkinter Gui to work with the temperature reading using also sqlite database this was taking reading from a crontab python file.
+
 ----
 
 # 7 August
