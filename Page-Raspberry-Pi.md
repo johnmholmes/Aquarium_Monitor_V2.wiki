@@ -25,13 +25,11 @@ After that the Pi will require a restart for this to work with the sensors be co
 
 - For the ESP32 side of thing See https://github.com/PaulStoffregen/OneWire for more details on OneWire.h
 
-----
-
-# Issues found with this setup
-
-After some trials I have desidered to not go down this path this is explained in video number 16 after advise from other members on the Node Red forum.
+- Issues found with this setup after some trials I have decided to not go down this path this is explained in video number 16 after advise from other members on the Node Red forum.
 
 https://discourse.nodered.org/t/ds18b20-80deg-readings-can-it-be-filter-out-in-node-red/80429
+
+----
 
 ### Node Red
 
