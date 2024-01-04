@@ -1,3 +1,7 @@
+# 2 Jan 2024
+
+Changing the backup heater sketch to simplify it see its own page for details.
+
 # 18 August
 
 After a few days of testing I can report that the backup heater module is working and is rebooting.
